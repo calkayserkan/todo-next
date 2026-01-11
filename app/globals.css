@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme inline {
+  /*-----------------------Light-------------------------*/
+  --color-LightBackground: #f6ffcc;
+  --color-LightPrimary: #536600;
+  --color-LightSecondary: #ecff99;
+  --color-LightAccent: #d0ff00;
+  --color-LightTextPrimary: #1d2400;
+  --color-LightTextSecondary: #a7cc00;
+  /*-----------------------Dark-------------------------*/
+  --color-DarkBackground: #1d2400;
+  --color-DarkPrimary: #a3d977;
+  --color-DarkSecondary: #536600;
+  --color-DarkAccent: #ecff99;
+  --color-DarkTextPrimary: #faffe5;
+  --color-DarkTextSecondary: #7d9900;
+}
+@layer base {
+  html {
+    font-family: "JetBrains Mono", system-ui, monospace;
+  }
+}
